@@ -48,3 +48,7 @@
 ^vendor$
 ^\.wintermute-cpp$
 ^\.yolobox\.toml$
+
+^benchmark_2026_mlr3automl$
+^data-raw$
+^_pkgdown\.yml$

@@ -179,3 +179,5 @@ revdep/
 .claude/worktrees
 .yolobox.toml
 AGENTS.d/yolobox.md
+
+benchmark_2026_mlr3automl
