@@ -1,10 +1,36 @@
-Package: tabarenaR
-Title: What the Package Does (One Line, Title Case)
+Package: mlr3arena
+Title: Score Benchmark Results Against the 'TabArena' Leaderboard
 Version: 0.0.0.9000
 Authors@R:
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Marc", "Becker", , "marcbecker@posteo.de", role = c("cre", "aut", "cph"),
+           comment = c(ORCID = "0000-0002-8115-0400"))
+Description: Compares the results of a machine learning framework with the
+    public 'TabArena' leaderboard. Converts scores of 'mlr3' experiments
+    into the 'TabArena' result format, downloads the reference results of
+    the leaderboard methods, and computes the leaderboard and per-dataset
+    comparison tables through the 'tabarena' 'Python' package. Also
+    provides the 'TabArena' tasks, evaluation measures, and the split of
+    'TabArena-Lite'.
 License: LGPL (>= 3)
+URL: https://mlr3arena.mlr-org.com, https://github.com/mlr-org/mlr3arena
+BugReports: https://github.com/mlr-org/mlr3arena/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    checkmate,
+    cli,
+    data.table,
+    mlr3 (>= 1.0.0),
+    mlr3misc (>= 0.15.1),
+    reticulate (>= 1.41.0),
+    tools,
+    utils
+Suggests:
+    curl,
+    mlr3oml,
+    testthat (>= 3.0.0)
 Config/roxygen2/version: 8.1.0
+Config/testthat/edition: 3
 Encoding: UTF-8
+NeedsCompilation: no
 Roxygen: list(markdown = TRUE)
