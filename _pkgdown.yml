@@ -1,0 +1,23 @@
+url: https://mlr3arena.mlr-org.com
+
+template:
+  bootstrap: 5
+
+reference:
+  - title: Package
+    contents:
+      - mlr3arena-package
+  - title: Leaderboard
+    contents:
+      - as_tabarena_scores
+      - tabarena_compare
+      - tabarena_methods
+      - tabarena_download
+  - title: Comparison per task
+    contents:
+      - tabarena_table
+  - title: Tasks
+    contents:
+      - tabarena_tasks
+      - tabarena_measure
+      - tabarena_lite_split
